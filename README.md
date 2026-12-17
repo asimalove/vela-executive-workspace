@@ -1,5 +1,6 @@
 # Vela — Executive Workspace
 
+[▶ Watch the 26-second video](https://asimalove.github.io/vela-executive-workspace/Vela-Orbit.mp4) · Local version with Ollama  
 [Open the interactive demo](https://asimalove.github.io/vela-executive-workspace/)
 
 Vela combines task management, a daily briefing and optional on-device AI for professional writing, technical help and planning.
