@@ -1,20 +1,15 @@
 # Vela — Executive Workspace
 
-An executive operations prototype built to organize an inbox, extract actionable requests, track tasks and generate a daily briefing.
+[Open the interactive demo](https://asimalove.github.io/vela-executive-workspace/)
 
-## Demo
-Open `index.html` in a modern browser, or deploy this repository using GitHub Pages.
-
-## Features
-- Email import and rule-based priority classification
-- Action-item extraction and task creation
-- Editable reply drafts
-- Task tracking and automatic daily briefing
-- Responsive interface with animated blue-violet waves
-- Browser-local persistence
-
-## Implementation
-HTML, CSS and JavaScript. This prototype uses deterministic rules, not a live AI API. It does not connect to a real inbox or send emails. Sample data is fictional.
+Vela combines task management, a daily briefing and optional on-device AI for professional writing, technical help and planning.
 
 ## Try it
-Import an email with a request and deadline, extract tasks, add them to the task list, then open the daily briefing.
+1. Add a task and mark a different one complete.
+2. Open Daily briefing to see the updated agenda.
+3. In Assistant, choose Enable AI and wait for the model download. Select Planning and send your prompt. Review the response before adding a task.
+
+## How it works
+The GitHub Pages edition uses HTML, CSS and JavaScript with browser-local task storage. Chat is temporary. Optional WebLLM inference requires WebGPU, sufficient memory and an initial model download from external hosts. The model depends on compatibility. No API key is required. Use sample data only.
+
+The separate development version uses FastAPI, SQLite and Ollama. Its accounts and data are not connected to this demo.
